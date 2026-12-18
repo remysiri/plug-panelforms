@@ -1,7 +1,7 @@
-import PanelForms from "./components/PanelForms.vue";
+import PanelFormsView from "./PanelFormsView.js";
 
-panel.plugin("plug/panelforms", {
+window.panel.plugin("plug/panelforms", {
 	components: {
-		panelforms: PanelForms
+		"k-panelforms-view": PanelFormsView
 	}
 });

@@ -1,1 +1,11 @@
-.k-panelforms-view .k-table-column{cursor:pointer}.k-panelforms-view .k-bar{margin-top:10px}.k-panelforms-export-bar{margin-block:15px}.k-panelforms-export .k-button-text{display:flex;align-items:center;gap:10px}
+.k-panelforms-view .k-tabs {
+	margin-bottom: var(--spacing-6);
+}
+
+.k-panelforms-table td:not(.k-table-options-column) {
+	cursor: pointer;
+}
+
+.k-panelforms-pagination {
+	margin-top: var(--spacing-3);
+}

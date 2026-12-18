@@ -1,9 +1,13 @@
 {
   "name": "plug-panelforms",
+  "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "npx -y kirbyup src/index.js --watch",
-    "serve": "npx -y kirbyup serve src/index.js",
-    "build": "npx -y kirbyup src/index.js"
+    "build": "esbuild src/index.js --bundle --format=esm --minify --target=es2022 --outfile=index.js",
+    "dev": "esbuild src/index.js --bundle --format=esm --target=es2022 --outfile=index.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
   },
   "dependencies": {
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
