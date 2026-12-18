@@ -202,12 +202,14 @@ export default {
 						.join("")
 			);
 
+			// Kirby 6 escapes plain strings in `text`; every value above is
+			// escaped already, so the markup is marked as trusted HTML
 			this.$panel.drawer.open({
 				component: "k-text-drawer",
 				props: {
 					icon: "email",
 					title: row.date,
-					text: parts.join("")
+					text: this.$panel.html(parts.join(""))
 				}
 			});
 		},

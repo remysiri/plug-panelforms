@@ -11,7 +11,8 @@ the old Uniform `site/logs/*.log` files are no longer read.
 - Server-side pagination (20 per page); the Excel export fetches every submission
 - Columns and the export use the field labels from the plug-forms config, in config order
 - Detail drawer shows every field, uploaded file names, date, language, page, IP and browser
-- Submission values are HTML-escaped in the detail drawer (they were inserted raw before)
+- Submission values are HTML-escaped in the detail drawer (they were inserted raw before);
+  the drawer markup is passed as trusted HTML (`$panel.html()`), as Kirby 6 escapes plain strings
 - Tabs only appear with more than one form; each tab shows its submission count
 - Clear messages when plug-forms is missing or there are no submissions yet
 
